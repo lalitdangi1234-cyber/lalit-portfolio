@@ -134,33 +134,75 @@ const projects = [
   {
     id: "cnn",
     number: "03",
-    title: "CNN Plant Disease Classification",
-    version: "",
-    category: "Deep Learning / Computer Vision",
-    status: "In Development",
-    icon: "🌱",
+    title: "PotatoCare AI",
+    version: "V2.0",
+    category: "Deep Learning / Computer Vision / Explainable AI",
+    status: "Research Completed",
+    icon: "\u{1F331}",
     description:
-      "A computer vision project focused on identifying plant leaf diseases using Convolutional Neural Networks and image classification techniques.",
-    model: "Convolutional Neural Network",
-    metrics: [],
+      "An end-to-end deep learning research platform for potato leaf disease classification using tuned EfficientNetB0, Grad-CAM explainability, FastAPI and an interactive React dashboard.",
+    model: "Tuned EfficientNetB0",
+    metrics: [
+      { label: "Test Accuracy", value: "96.59%" },
+      { label: "Macro F1", value: "93.48%" },
+      { label: "Backend Coverage", value: "100%" },
+    ],
     highlights: [
-      "Plant leaf image classification",
-      "Image preprocessing",
-      "Convolutional Neural Networks",
-      "Deep learning model evaluation",
-      "Application development in progress",
+      "2,152 potato leaf images across 3 classes",
+      "Group-aware training, validation and test splitting",
+      "5 initial model configurations compared",
+      "12 completed hyperparameter tuning trials",
+      "99.07% validation accuracy",
+      "96.59% independent test accuracy",
+      "97.56% test balanced accuracy",
+      "Grad-CAM explainable AI integration",
+      "3 random seed stability experiments",
+      "55 documented API paths",
+      "593 out of 593 backend tests passed locally",
+      "100% measured statement and branch coverage",
+      "170 local research visualizations",
+      "9-section interactive research dashboard",
+      "Public source-code repository",
     ],
     technologies: [
       "Python",
       "TensorFlow",
+      "Keras",
+      "EfficientNetB0",
       "CNN",
-      "NumPy",
+      "Transfer Learning",
+      "Grad-CAM",
       "Computer Vision",
+      "FastAPI",
+      "React",
+      "Vite",
+      "Pytest",
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "Matplotlib",
     ],
-    screenshots: [],
-    github: `${github}/CNN-Plant-Disease-Classification`,
+    screenshots: [
+      {
+        src: "/projects/cnn-dashboard.png",
+        label: "Testing Dashboard",
+      },
+      {
+        src: "/projects/cnn-tests.png",
+        label: "Automated Tests",
+      },
+      {
+        src: "/projects/cnn-coverage.png",
+        label: "Code Coverage",
+      },
+      {
+        src: "/projects/cnn-modules.png",
+        label: "Module Coverage",
+      },
+    ],
+    github: `${github}/CNN-Plant-Disease-Classification-V2`,
     note:
-      "Project development is ongoing. Final evaluation results will be published after testing.",
+      "Results are based on 323 held-out dataset images. Real-world field accuracy is unverified. The public repository contains source code and selected testing graphs. Dataset and model artifacts are excluded pending rights verification. Live deployment is pending.",
   },
 ];
 
@@ -479,8 +521,8 @@ function App() {
         <div className="achievement-strip">
           {[
             ["2", "Deployed ML Applications"],
-            ["20", "Technologies & Skills"],
-            ["56/56", "Food Delivery API Tests"],
+            ["3", "Featured AI / ML Projects"],
+            ["593/593", "CNN Backend Tests"],
             ["3 Months", "AI / ML Training"],
           ].map(([value, label]) => (
             <div className="achievement-card" key={label}>
@@ -521,8 +563,7 @@ function App() {
                 model optimization and full-stack machine learning applications.
               </p>
               <p>
-                My projects include deployed air quality prediction and food
-                delivery time prediction systems with interactive analytics.
+                My projects include deployed air quality and food delivery prediction systems, along with PotatoCare AI, a deep learning research platform for potato leaf disease classification.
               </p>
             </article>
 
@@ -576,7 +617,7 @@ function App() {
           />
 
           <div className="project-filters">
-            {["All", "Deployed", "In Development"].map((item) => (
+            {["All", "Deployed", "Research Completed"].map((item) => (
               <button
                 type="button"
                 key={item}
