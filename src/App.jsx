@@ -481,7 +481,7 @@ function App() {
 
             <div className="hero-buttons resume-buttons">
               <a
-                href="/Raj_Resume.pdf"
+                href="/Lalit_Dangi_ATS_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn secondary"
@@ -489,7 +489,7 @@ function App() {
                 View Resume ↗
               </a>
               <a
-                href="/Raj_Resume.pdf"
+                href="/Lalit_Dangi_ATS_Resume.pdf"
                 download="Lalit_Dangi_Resume.pdf"
                 className="btn secondary"
               >
@@ -753,7 +753,7 @@ function App() {
               <h3>Resume</h3>
               <p>Learn more about my education, training and skills.</p>
               <a
-                href="/Raj_Resume.pdf"
+                href="/Lalit_Dangi_ATS_Resume.pdf"
                 download="Lalit_Dangi_Resume.pdf"
                 className="btn primary"
               >
